@@ -1,6 +1,6 @@
-KERNEL_SOURCE=https://github.com/MiCode/Xiaomi_Kernel_OpenSource.git
-KERNEL_SOURCE_BRANCH=cmi-r-oss
-KERNEL_CONFIG=vendor/umi_user_defconfig
+KERNEL_SOURCE=https://github.com/realme-kernel-opensource/realme_gt-AndroidT-kernel-source.git
+KERNEL_SOURCE_BRANCH=master
+KERNEL_CONFIG=vendor/lahaina-qgki_defconfig
 KERNEL_IMAGE_NAME=Image.gz-dtb
 ARCH=arm64
 
@@ -31,8 +31,8 @@ CUSTOM_GCC_32_BRANCH=
 CUSTOM_GCC_32_BIN=arm-linux-androideabi-
 
 ENABLE_KERNELSU=true
-KERNELSU_INSTALLER=https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh
-KERNELSU_TAG=0.9.5
+KERNELSU_INSTALLER=https://raw.githubusercontent.com/KernelSU-Next/KernelSU-Next/legacy/kernel/setup.sh
+KERNELSU_TAG=legacy
 KSU_EXPECTED_SIZE=
 KSU_EXPECTED_HASH=
 BUILD_KERNELSU_BOOT_IMG=false
